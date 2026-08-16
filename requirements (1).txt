@@ -1,0 +1,10 @@
+cohere>=5.5.0
+streamlit>=1.36.0
+faiss-cpu>=1.8.0
+pypdf>=4.2.0
+numpy>=1.26.0
+tiktoken>=0.7.0
+SpeechRecognition>=3.10.4
+audio-recorder-streamlit>=0.0.10
+pydub>=0.25.1
+python-dotenv>=1.0.1
